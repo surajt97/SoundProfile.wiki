@@ -1,5 +1,5 @@
-# Sound Profile Management
-# Requirement and Specification Document
+# Sound Profile Management 
+## Software Requirements Specifications Document
 ### 13/03/2017
 ### Version: 1.0
 ## 1. Project Abstract
