@@ -23,11 +23,11 @@ It displays text fields that take inputs of day, start time and end time.
 
 ### Main Design Part:
 UML Class Diagram:
-
+![](https://github.com/surajt97/SoundProfile/blob/master/uml.png)
 
 Data Flow Diagram:
 		
-
+![](https://github.com/surajt97/SoundProfile/blob/master/dfd.png)
 
 
 ### Low Level Design:
